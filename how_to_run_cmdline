@@ -1,0 +1,17 @@
+1. Open MySQL 8.0 Command Line Client
+
+2. Run the database creation script
+
+SOURCE path/to/01_create_database.sql;
+
+3. Create the tables
+
+SOURCE path/to/02_create_tables.sql;
+
+4. Insert sample data
+
+SOURCE path/to/03_insert_data.sql;
+
+5. Run the queries
+
+SOURCE path/to/04_queries.sql;
